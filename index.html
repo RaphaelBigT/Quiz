@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="practice quiz project" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <img id="logo" alt="TK logo" src="data:image/png;base64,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">
+      <h1>Oluwatobi Raphael Kuye</h1>
+      <nav>
+        <ul>
+          <li><a href="#participant-info">INFO</a></li>
+          <li><a href="#random-questions1">RQ1</a></li>
+          <li><a href="#random-questions2">RQ2</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <form method="get" action="mailto:raphaaeltoby900@gmail.com">
+        <section role="region" aria-labelledby="participant-info">
+          <h2 id="participant-info">Participant Info</h2>
+          <div class="info">
+            <label for="participant-name">Name:</label>
+            <input type="text" name="participant-name" id="participant-name" />
+          </div>
+          <div class="info">
+            <label for="participant-email">Email:</label>
+            <input type="email" name="participant-email" id="participant-email" />
+          </div>
+          <div class="info">
+            <label for="birth-date">Date of Birth:</label>
+            <input type="date" name="birth-date" id="birth-date" />
+          </div>
+        </section>
+        <section role="region" aria-labelledby="random-questions1">
+          <h2 id="random-questions1">Random Questions 1</h2>
+          <div class="question-block">
+            <h3><span class="sr-only">Question</span>1</h3>
+            <fieldset class="question" name="random-question-one">
+              <legend>
+                If Ares and Zeus represent war and thunder respectively, then, does Athena
+                represents wisdom?
+              </legend>
+              <ul class="answers-list">
+                <li>
+                  <label for="q1-a1">
+                    <input type="radio" id="q1-a1" name="q1" value="true" />
+                    True
+                  </label>
+                </li>
+                <li>
+                  <label for="q1-a2">
+                    <input type="radio" id="q1-a2" name="q1" value="false" />
+                    False
+                  </label>
+                </li>
+              </ul>
+            </fieldset>
+          </div>
+          <div class="question-block">
+            <h3><span class="sr-only">Question</span>2</h3>
+            <fieldset class="question" name="random-question-one">
+              <legend>
+                Charles Darwin propounded the theory of evolution by natural selection?
+              </legend>
+              <ul class="answers-list">
+                <li>
+                  <label for="q2-a1">
+                    <input type="radio" id="q2-a1" name="q2" value="true" />
+                    True
+                  </label>
+                </li>
+                <li>
+                  <label for="q2-a2">
+                    <input type="radio" id="q2-a2" name="q2" value="false" />
+                    False
+                  </label>
+                </li>
+              </ul>
+            </fieldset>
+          </div>
+        </section>
+        <section role="region" aria-labelledby="random-questions2">
+          <h2 id="random-questions2">Random Questions 2</h2>
+          <div class="formrow">
+            <div class="question-block">
+              <label for="selector">If it takes 700 people to lift one house, will 8400 people be able to lift 12 houses?</label>
+            </div>
+            <div class="answer">
+              <select name="selector" id="selector" required>
+                <option value="">Select an option</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+              </select>
+            </div>
+            <div class="question-block">
+              <label for="css-textarea">What areas do you think need improvement?</label>
+            </div>
+            <div class="answer">
+              <textarea id="css-textarea" name="css-questions" rows="5" cols="24"></textarea>
+            </div>
+          </div>
+        </section>
+        <button type="submit">Send</button>
+      </form>
+    </main>
+    <footer>
+      <address>
+        <a href="https://freecodecamp.org">John Doe</a><br />
+        Epe<br />
+        Lagos<br />
+        Nigeria
+      </address>
+    </footer>
+  </body>
+</html>
